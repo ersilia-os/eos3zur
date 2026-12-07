@@ -29,16 +29,16 @@ Last packaged on 2026-08-31.
 Below are the **Output Columns** of the model:
 | Name | Type | Direction | Description |
 |------|------|-----------|-------------|
-| feat_00 | float |  | Feature 0 for the Estate descriptors |
-| feat_01 | float |  | Feature 1 for the Estate descriptors |
-| feat_02 | float |  | Feature 2 for the Estate descriptors |
-| feat_03 | float |  | Feature 3 for the Estate descriptors |
-| feat_04 | float |  | Feature 4 for the Estate descriptors |
-| feat_05 | float |  | Feature 5 for the Estate descriptors |
-| feat_06 | float |  | Feature 6 for the Estate descriptors |
-| feat_07 | float |  | Feature 7 for the Estate descriptors |
-| feat_08 | float |  | Feature 8 for the Estate descriptors |
-| feat_09 | float |  | Feature 9 for the Estate descriptors |
+| feat_00 | float | high | Feature 0 for the Estate descriptors |
+| feat_01 | float | high | Feature 1 for the Estate descriptors |
+| feat_02 | float | high | Feature 2 for the Estate descriptors |
+| feat_03 | float | high | Feature 3 for the Estate descriptors |
+| feat_04 | float | high | Feature 4 for the Estate descriptors |
+| feat_05 | float | high | Feature 5 for the Estate descriptors |
+| feat_06 | float | high | Feature 6 for the Estate descriptors |
+| feat_07 | float | high | Feature 7 for the Estate descriptors |
+| feat_08 | float | high | Feature 8 for the Estate descriptors |
+| feat_09 | float | high | Feature 9 for the Estate descriptors |
 
 _10 of 79 columns are shown_
 ### Source and Deployment
